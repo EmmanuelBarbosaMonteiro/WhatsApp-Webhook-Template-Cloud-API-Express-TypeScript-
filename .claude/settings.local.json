@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir D:\\\\\\\\webhhok)",
+      "WebFetch(domain:developers.facebook.com)"
+    ]
+  }
+}
